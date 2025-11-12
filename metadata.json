@@ -1,0 +1,14 @@
+{
+  "uuid": "swappy-screenshot@brian.dekkpro.no",
+  "name": "Swappy Screenshot",
+  "description": "Take screenshots and automatically open them in Swappy for editing",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49"
+  ],
+  "version": 1,
+  "url": "https://github.com/brian/swappy-screenshot"
+}
